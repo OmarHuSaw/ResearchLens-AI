@@ -1,0 +1,5 @@
+run,answerable,valid_citation_indices,incorrect_abstentions,unanswerable,correct_abstentions
+V1 / 1.5B,5,0,1,3,3
+V2 / 1.5B,5,1,0,3,2
+V3 / 3B,5,4,1,3,3
+Fresh / 3B,6,4,2,3,3

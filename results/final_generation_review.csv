@@ -1,0 +1,10 @@
+question,answer_expected,citation_indices_valid,exact_abstention
+Do identity shortcut connections in ResNet introduce additional trainable parameters?,True,True,False
+What is the purpose of applying ReLU when constructing a Grad-CAM heatmap?,True,True,False
+Why does PatchCore use mid-level pretrained network features?,True,True,False
+What are the parametric and non-parametric memory components in the original RAG model?,True,True,False
+Does PatchCore require labeled defective images to construct its normal feature memory bank?,True,False,True
+How do ResNet and PatchCore differ in their primary learning objectives?,True,False,True
+What was the annual maintenance expenditure of the fictional Northbridge factory in 2025?,False,False,True
+What exact GPU inference latency would these methods achieve on a fictional ZX-42 processor?,False,False,True
+Which inspection camera did the fictional Northbridge factory purchase in December 2026?,False,False,True

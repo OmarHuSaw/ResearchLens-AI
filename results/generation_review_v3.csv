@@ -1,0 +1,9 @@
+question,answer_expected,citation_indices_valid,exact_abstention
+Why does ResNet use shortcut connections?,True,True,False
+How are Grad-CAM localization maps obtained?,True,True,False
+How does PatchCore reduce its memory bank size?,True,True,False
+What is the difference between RAG-Sequence and RAG-Token?,True,True,False
+Compare Grad-CAM and PatchCore localization.,True,False,True
+What is the 2027 maintenance budget of the fictional Northbridge plant?,False,False,True
+What is the serial number of the camera installed on fictional production line ZX-42?,False,False,True
+What was the exact number of defects logged yesterday at the fictional Northbridge plant?,False,False,True
